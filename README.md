@@ -1,160 +1,83 @@
-# 🎓 UNIverse
+<div align="center">
 
-A comprehensive University Management System built with Spring Boot and Angular. UNIverse streamlines academic operations by providing a unified platform for students, faculty, and administrators.
+# UNIverse
 
-## Demo Video
+**A comprehensive university management system covering enrollment, scheduling, grading, and role-based access for students, faculty, and administrators.**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+</div>
+
+---
+
+## Overview
+
+UNIverse is a full-stack university management system with three distinct role-based interfaces — student, faculty, and supervisor — each with its own dashboard, permissions, and feature set. The backend exposes a RESTful API built with Spring Boot and Spring Data JPA, and the frontend is an Angular SPA with role-specific routing and views.
+
+---
+
+## Demo
 
 https://github.com/user-attachments/assets/99dd1d67-a258-4fe0-9f6f-d5f1e468c08a
 
+---
+
 ## Features
 
-### For Students
-- View enrolled courses and materials
+**Students**
+- View enrolled courses and lecture materials
 - Submit assignments and track deadlines
 - Access grades and academic progress
 - Receive announcements and event notifications
 
-### For Faculty (Doctors & TAs)
+**Faculty (Doctors and TAs)**
 - Manage assigned courses
 - Create and grade assignments
-- Upload lecture materials
-- Post announcements
+- Upload lecture materials and post announcements
 
-### For Supervisors
+**Supervisors**
 - Coordinate courses across departments
 - Manage faculty assignments
-- View system performance metrics
-- Oversee department operations
-
-## Screenshots
-
-### Authentication
-
-<p align="center">
-  <img src="assets/ui/auth/01_login.png" width="45%" alt="Login">
-  <img src="assets/ui/auth/02_choose_account.png" width="45%" alt="Choose Account Type">
-</p>
-
-
-### Student
-
-<p align="center">
-  <img src="assets/ui/roles/student/01_student_dashboard.png" width="45%" alt="Student Dashboard">
-  <img src="assets/ui/roles/student/02_student_courses.png" width="45%" alt="Student Courses">
-  <img src="assets/ui/roles/student/03_course_materials.png" width="45%" alt="Course Materials">
-  <img src="assets/ui/roles/student/04_assignments.png" width="45%" alt="Assignments">
-  <img src="assets/ui/roles/student/05_grades.png" width="45%" alt="Grades">
-  <img src="assets/ui/roles/student/06_announcements.png" width="45%" alt="Announcements">
-  <img src="assets/ui/roles/student/07_student_profile.png" width="45%" alt="Student Profile">
-</p>
-
-### Doctor
-
-<p align="center">
-  <img src="assets/ui/roles/doctor/01_doctor_dashboard.png" width="45%" alt="Doctor Dashboard">
-  <img src="assets/ui/roles/doctor/02_doctor_courses.png" width="45%" alt="Doctor Courses">
-  <img src="assets/ui/roles/doctor/03_manage_materials.png" width="45%" alt="Manage Materials">
-  <img src="assets/ui/roles/doctor/04_manage_assignments.png" width="45%" alt="Manage Assignments">
-  <img src="assets/ui/roles/doctor/05_grade_submissions.png" width="45%" alt="Grade Submissions">
-  <img src="assets/ui/roles/doctor/06_doctor_profile.png" width="45%" alt="Doctor Profile">
-</p>
-
-### Supervisor
-
-<p align="center">
-  <img src="assets/ui/roles/supervisor/01_supervisor_dashboard.png" width="45%" alt="Supervisor Dashboard">
-  <img src="assets/ui/roles/supervisor/02_manage_faculty.png" width="45%" alt="Manage Faculty">
-  <img src="assets/ui/roles/supervisor/03_manage_courses.png" width="45%" alt="Manage Courses">
-  <img src="assets/ui/roles/supervisor/04_performance_metrics.png" width="45%" alt="Performance Metrics">
-</p>
-
-## Tech Stack
-
-### Backend
-- **Java 17+** with **Spring Boot 3.x**
-- **Spring Data JPA** for persistence
-- **H2 Database** (development) / MySQL/PostgreSQL (production)
-- **RESTful API** architecture
-
-### Frontend
-- **Angular 17+**
-- **TypeScript**
-- **Responsive design**
-
-## Quick Start
-
-### Prerequisites
-- Java 17 or higher
-- Maven 3.8+
-- Node.js 18+ and npm
-
-### Backend Setup
-```bash
-# Navigate to backend directory
-cd backend
-
-# Build the project
-mvn clean install
-
-# Run the application
-mvn spring-boot:run
-```
-
-The API will be available at `http://localhost:8080/api`
-
-### Frontend Setup
-```bash
-# Navigate to frontend directory
-cd frontend
-
-# Install dependencies
-npm install
-
-# Start development server
-ng serve
-```
-
-The application will be available at `http://localhost:4200`
-
-## API Endpoints
-
-| Resource | Endpoint | Description |
-|----------|----------|-------------|
-| Students | `/api/students` | Student management |
-| Courses | `/api/courses` | Course operations |
-| Doctors | `/api/doctors` | Faculty management |
-| TAs | `/api/teaching-assistants` | TA management |
-| Supervisors | `/api/supervisors` | Admin operations |
-
-## Database Console
-
-Access the H2 database console at: `http://localhost:8080/api/h2-console`
-
-## Project Structure
-
-```
-UNIverse/
-├── backend/                 # Spring Boot application
-│   ├── src/main/java/
-│   │   ├── controller/      # REST controllers
-│   │   ├── service/         # Business logic
-│   │   ├── repository/      # Data access layer
-│   │   ├── model/           # Entity classes
-│   │   └── config/          # Configuration files
-│   └── pom.xml
-├── frontend/                # Angular application
-│   ├── src/
-│   │   ├── app/             # Components & services
-│   │   └── assets/          # Static assets
-│   └── package.json
-└── README.md
-```
-
-## Documentation
-
-- **[Backend Setup Guide](BACKEND_SETUP.md)** - Detailed backend configuration
-- **[Implementation Summary](IMPLEMENTATION_SUMMARY.md)** - Technical documentation
+- View system performance metrics and oversee department operations
 
 ---
 
-⭐ **UNIverse** - Empowering Education Through Technology
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Backend | Java 17, Spring Boot 3.x, Spring Data JPA |
+| Database | H2 (development), MySQL/PostgreSQL (production) |
+| Frontend | Angular 17+, TypeScript |
+| API | RESTful HTTP |
+| Build | Maven, Angular CLI |
+
+---
+
+## Running Locally
+
+**Prerequisites:** Java 17+, Maven 3.8+, Node.js 18+
+
+**Backend**
+```bash
+cd backend
+mvn spring-boot:run
+```
+API available at `http://localhost:8080/api`
+
+**Frontend**
+```bash
+cd frontend
+npm install
+ng serve
+```
+App available at `http://localhost:4200`
+
+---
+
+## Authors
+
+Jana Rashed · Esraa AbdElhay · Nour El Saraf · Mohamed Wahban · Yousef Rashidy
